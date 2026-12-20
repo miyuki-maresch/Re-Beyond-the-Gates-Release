@@ -11,7 +11,8 @@ The original version (`v1.0`) was created and submitted for **MultimediaProjekt 
 
 ## Controls
 * **Move / Sprint:** `WASD` + `Left Shift`
-* **Interact / Advance Dialogue:** `E` / `Space`
+* **Interact** `E` 
+* **Advance Dialogue:** `Space`
 * **Inventory:** `I`
 * **Pause Menu:** `Esc`
 
